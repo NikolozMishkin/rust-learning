@@ -1,0 +1,19 @@
+[package]
+name = "math"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+rust_math = { version = "0.3.7", optional = true }
+nalgebra = { version = "0.33.0", optional = true }
+
+[features]
+default = ["basic_math"]
+basic_math = []
+stat = ["basic_math"]
+advance_math = ["dep:rust_math"]
+matrix = ["dep:nalgebra"]
+
+[lints]
+workspace = true

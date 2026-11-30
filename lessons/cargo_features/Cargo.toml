@@ -1,0 +1,11 @@
+[package]
+name = "cargo_features"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+math = { path = "../../math", default-features = false, features = ["stat"] }
+
+[lints]
+workspace = true
