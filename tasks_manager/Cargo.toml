@@ -1,0 +1,10 @@
+[workspace]
+
+
+members = ["core_data_utility",
+    "tasks",
+    "cli"
+, "my_new_crate"]
+
+
+resolver = "3"

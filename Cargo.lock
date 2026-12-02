@@ -1175,6 +1175,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "macro_basic"
+version = "0.1.0"
+
+[[package]]
 name = "math"
 version = "0.1.0"
 dependencies = [
